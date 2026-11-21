@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreenJeans: Hostline and Muse Setup Kit</title>
+<meta name="description" content="I build agent tooling in the open. Hostline for VS Code agent sessions on your phone, and the Muse Setup Kit for running a disciplined personal agent.">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.55; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.25rem; margin: 0 0 8px; letter-spacing: -0.01em; }
+  p { margin: 0 0 14px; }
+  .tagline { font-size: 1.05rem; opacity: .85; margin-bottom: 10px; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 18px 0 8px; }
+  .links a, .card a { font-weight: 600; text-decoration: none; }
+  .links a:hover, .card a:hover { text-decoration: underline; }
+  section.card { border: 1px solid color-mix(in srgb, currentColor 18%, transparent); border-radius: 12px; padding: 22px; margin: 22px 0; }
+  .card p:last-child { margin-bottom: 0; }
+  .card .actions { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 12px; }
+  .muted { opacity: .75; font-size: .95rem; }
+  footer { margin-top: 36px; font-size: .9rem; opacity: .7; }
+  hr { border: none; border-top: 1px solid color-mix(in srgb, currentColor 14%, transparent); margin: 32px 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>GreenJeans</h1>
+    <p class="tagline">I build agent tooling in the open.</p>
+    <p>Mostly that means two projects right now. One puts your VS Code agent sessions on your phone. The other is the procedures kit I use to run my own personal agent.</p>
+    <nav class="links">
+      <a href="https://github.com/GreenJeans">GitHub</a>
+      <a href="https://discord.gg/4u9DKfMsVs">Discord</a>
+      <a href="https://www.linkedin.com/in/tylermorita">LinkedIn</a>
+    </nav>
+  </header>
+
+  <section class="card" id="hostline">
+    <h2>Hostline</h2>
+    <p>A native Android client for VS Code agent sessions, built on Microsoft's Agent Host Protocol.</p>
+    <p>I built it because I kept getting stuck at my desk babysitting sessions. From your phone you can watch the transcript, get pinged when the agent is waiting on you, read the diff, and approve or deny tool calls.</p>
+    <p class="muted">Monitoring is free. Approvals and steering are Pro, a one time unlock. It connects to your own tunnel or a self hosted server. No relay, no account, no telemetry. iOS is in the works.</p>
+    <div class="actions">
+      <a href="https://play.google.com/store/apps/details?id=com.greenjeans.ahpclient">Google Play</a>
+      <a href="https://github.com/GreenJeans/ahp-android-client">GitHub</a>
+      <a href="https://github.com/microsoft/agent-host-protocol">Agent Host Protocol</a>
+    </div>
+    <p class="muted" style="margin-top:14px">Support: open an issue on GitHub or ask in Discord. Privacy policy: <a href="#hostline">[link to move under this domain before launch]</a></p>
+  </section>
+
+  <section class="card" id="kit">
+    <h2>Muse Setup Kit</h2>
+    <p>A kit for turning a fresh Muse install into a disciplined personal agent. Procedures, memory, a morning brief, and patterns for coordination if you want them.</p>
+    <p>Everything in it came from a working setup, then got scrubbed clean. Patterns travel, personal data does not.</p>
+    <p class="muted">Free and open source. Current release is linked from the repo.</p>
+    <div class="actions">
+      <a href="https://github.com/GreenJeans/muse-setup-kit">GitHub</a>
+      <a href="https://discord.gg/4u9DKfMsVs">Discord server</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I'm Tyler Morita. Lead Quality Engineer at InEight, where I build AI agent frameworks and engineering standards.</p>
+    <p>Outside work I ship the projects above and hang out in agent communities, mostly r/MuseAgent, sharing what actually works and what breaks.</p>
+  </section>
+
+  <hr>
+  <footer>
+    <p>No tracking, no cookies on this page. Contact is GitHub and Discord for now.</p>
+  </footer>
+</main>
+</body>
+</html>
