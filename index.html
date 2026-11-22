@@ -5,22 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GreenJeans: Hostline and Muse Setup Kit</title>
 <meta name="description" content="I build agent tooling in the open. Hostline for VS Code agent sessions on your phone, and the Muse Setup Kit for running a disciplined personal agent.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://capngreenjeans.com/">
+<meta property="og:title" content="GreenJeans: Hostline and Muse Setup Kit">
+<meta property="og:description" content="I build agent tooling in the open. Hostline for VS Code agent sessions on your phone, and the Muse Setup Kit for running a disciplined personal agent.">
+<meta property="og:image" content="https://capngreenjeans.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GreenJeans: Hostline and Muse Setup Kit">
+<meta name="twitter:description" content="I build agent tooling in the open. Hostline for VS Code agent sessions on your phone, and the Muse Setup Kit for running a disciplined personal agent.">
+<meta name="twitter:image" content="https://capngreenjeans.com/og-image.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232e5339'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='36' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
   body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.55; }
   main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
-  h1 { font-size: 2rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+  h1 { font-size: 2.5rem; margin: 0 0 6px; letter-spacing: -0.02em; }
   h2 { font-size: 1.25rem; margin: 0 0 8px; letter-spacing: -0.01em; }
   p { margin: 0 0 14px; }
+  p a { text-decoration: underline; }
+  ::selection { background: #2e5339; color: #fff; }
+  a:focus-visible { outline: 2px solid #2e5339; outline-offset: 2px; border-radius: 2px; }
   .tagline { font-size: 1.05rem; opacity: .85; margin-bottom: 10px; }
   .links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 18px 0 8px; }
   .links a, .card a { font-weight: 600; text-decoration: none; }
   .links a:hover, .card a:hover { text-decoration: underline; }
+  .links a, .card .actions a { padding: 6px 0; }
   section.card { border: 1px solid color-mix(in srgb, currentColor 18%, transparent); border-radius: 12px; padding: 22px; margin: 22px 0; }
+  section.card.lead { border-width: 2px; border-color: color-mix(in srgb, currentColor 32%, transparent); }
+  .card.lead h2 { font-size: 1.45rem; }
+  .card img.shot { display: block; max-width: 260px; width: 100%; height: auto; border-radius: 10px; border: 1px solid color-mix(in srgb, currentColor 18%, transparent); margin: 4px 0 14px; }
   .card p:last-child { margin-bottom: 0; }
   .card .actions { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 12px; }
+  .card .support { margin-top: 14px; }
   .muted { opacity: .75; font-size: .95rem; }
+  .closer { margin-top: 26px; font-size: 1.02rem; }
   footer { margin-top: 36px; font-size: .9rem; opacity: .7; }
   hr { border: none; border-top: 1px solid color-mix(in srgb, currentColor 14%, transparent); margin: 32px 0; }
 </style>
@@ -38,8 +57,9 @@
     </nav>
   </header>
 
-  <section class="card" id="hostline">
+  <section class="card lead" id="hostline">
     <h2>Hostline</h2>
+    <img class="shot" src="hostline-shot.jpg" width="540" height="960" loading="lazy" alt="Hostline on a phone, showing a live VS Code agent session: the transcript, test results, and quick replies">
     <p>A native Android client for VS Code agent sessions, built on Microsoft's Agent Host Protocol.</p>
     <p>I built it because I kept getting stuck at my desk babysitting sessions. From your phone you can watch the transcript, get pinged when the agent is waiting on you, read the diff, and approve or deny tool calls.</p>
     <p class="muted">Monitoring is free. Approvals and steering are Pro, a one time unlock. It connects to your own tunnel or a self hosted server. No relay, no account, no telemetry. iOS is in the works.</p>
@@ -48,7 +68,7 @@
       <a href="https://github.com/GreenJeans/ahp-android-client">GitHub</a>
       <a href="https://github.com/microsoft/agent-host-protocol">Agent Host Protocol</a>
     </div>
-    <p class="muted" style="margin-top:14px">Support: open an issue on GitHub or ask in Discord. <a href="https://greenjeans.github.io/ahp-client-legal/privacy-policy">Privacy policy</a></p>
+    <p class="muted support">Support: open an issue on GitHub or ask in Discord. <a href="https://greenjeans.github.io/ahp-client-legal/privacy-policy">Privacy policy</a></p>
   </section>
 
   <section class="card" id="kit">
@@ -66,6 +86,7 @@
     <h2>About</h2>
     <p>I'm Tyler Morita. Lead Quality Engineer at InEight, where I build AI agent frameworks and engineering standards.</p>
     <p>Outside work I ship the projects above and hang out in agent communities, mostly r/MuseAgent, sharing what actually works and what breaks.</p>
+    <p class="closer">Start anywhere: <a href="https://play.google.com/store/apps/details?id=com.greenjeans.ahpclient">Hostline on Google Play</a>, <a href="https://github.com/GreenJeans/muse-setup-kit">the kit on GitHub</a>, or <a href="https://discord.gg/4u9DKfMsVs">say hi in Discord</a>.</p>
   </section>
 
   <hr>
