@@ -1,0 +1,18 @@
+# GreenJeans
+
+> Tyler Morita (GreenJeans) builds open-source AI agent tooling: a mobile client for Microsoft's Agent Host Protocol, a CLI that connects agent hosts over dev tunnels, and a setup kit for running a disciplined personal agent. Lead Quality Engineer at InEight, where he builds AI agent frameworks and engineering standards.
+
+## Projects
+
+- [Hostline](https://github.com/GreenJeans/ahp-android-client): Native Android client for VS Code agent sessions, built on Microsoft's Agent Host Protocol. First mobile client listed on Microsoft's AHP implementations page. Watch transcripts, get pinged when an agent waits on you, approve or deny tool calls from your phone. On Google Play: https://play.google.com/store/apps/details?id=com.greenjeans.ahpclient
+- [ahp-devtunnel-cli](https://github.com/GreenJeans/ahp-devtunnel-cli): Command line bridge between agent hosts and clients over Microsoft dev tunnels. Publishes and connects Agent Host Protocol sessions through a dev tunnel, with session bookkeeping handled in the CLI.
+- [Muse Setup Kit](https://github.com/GreenJeans/muse-setup-kit): Kit for turning a fresh Muse install into a disciplined personal agent: procedures, memory, a morning brief, and coordination patterns. Free and open source.
+
+## Links
+
+- [Website](https://capngreenjeans.com/)
+- [GitHub](https://github.com/GreenJeans)
+- [LinkedIn](https://www.linkedin.com/in/tylermorita)
+- [Discord](https://discord.gg/4u9DKfMsVs)
+- [Agent Host Protocol](https://github.com/microsoft/agent-host-protocol)
+- [Hostline privacy policy](https://greenjeans.github.io/ahp-client-legal/privacy-policy)

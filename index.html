@@ -3,17 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GreenJeans: Hostline and Muse Setup Kit</title>
-<meta name="description" content="I build agent tooling in the open. Hostline for VS Code agent sessions on your phone, and the Muse Setup Kit for running a disciplined personal agent.">
+<title>GreenJeans: agent tooling, built in the open</title>
+<meta name="description" content="I build agent tooling in the open. Hostline puts VS Code agent sessions on your phone, ahp-devtunnel-cli connects agent hosts over dev tunnels, and the Muse Setup Kit is how I run a disciplined personal agent.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://capngreenjeans.com/">
-<meta property="og:title" content="GreenJeans: Hostline and Muse Setup Kit">
-<meta property="og:description" content="I build agent tooling in the open. Hostline for VS Code agent sessions on your phone, and the Muse Setup Kit for running a disciplined personal agent.">
+<meta property="og:title" content="GreenJeans: agent tooling, built in the open">
+<meta property="og:description" content="I build agent tooling in the open. Hostline for VS Code agent sessions on your phone, ahp-devtunnel-cli for reaching agent hosts over dev tunnels, and the Muse Setup Kit for running a disciplined personal agent.">
 <meta property="og:image" content="https://capngreenjeans.com/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="GreenJeans: Hostline and Muse Setup Kit">
-<meta name="twitter:description" content="I build agent tooling in the open. Hostline for VS Code agent sessions on your phone, and the Muse Setup Kit for running a disciplined personal agent.">
+<meta name="twitter:title" content="GreenJeans: agent tooling, built in the open">
+<meta name="twitter:description" content="I build agent tooling in the open. Hostline for VS Code agent sessions on your phone, ahp-devtunnel-cli for reaching agent hosts over dev tunnels, and the Muse Setup Kit for running a disciplined personal agent.">
 <meta name="twitter:image" content="https://capngreenjeans.com/og-image.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://capngreenjeans.com/#profile",
+      "mainEntity": { "@id": "https://capngreenjeans.com/#tyler" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://capngreenjeans.com/#tyler",
+      "name": "Tyler Morita",
+      "alternateName": "GreenJeans",
+      "url": "https://capngreenjeans.com/",
+      "jobTitle": "Lead Quality Engineer",
+      "worksFor": { "@type": "Organization", "name": "InEight" },
+      "sameAs": [
+        "https://github.com/GreenJeans",
+        "https://www.linkedin.com/in/tylermorita"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://capngreenjeans.com/#site",
+      "url": "https://capngreenjeans.com/",
+      "name": "GreenJeans",
+      "author": { "@id": "https://capngreenjeans.com/#tyler" }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Projects",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareSourceCode", "name": "Hostline", "codeRepository": "https://github.com/GreenJeans/ahp-android-client", "url": "https://capngreenjeans.com/#hostline" } },
+        { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareSourceCode", "name": "ahp-devtunnel-cli", "codeRepository": "https://github.com/GreenJeans/ahp-devtunnel-cli", "url": "https://capngreenjeans.com/#devtunnel" } },
+        { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareSourceCode", "name": "Muse Setup Kit", "codeRepository": "https://github.com/GreenJeans/muse-setup-kit", "url": "https://capngreenjeans.com/#kit" } }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232e5339'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='36' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
 <style>
   :root { color-scheme: light dark; }
@@ -49,7 +90,7 @@
   <header>
     <h1>GreenJeans</h1>
     <p class="tagline">I build agent tooling in the open.</p>
-    <p>Mostly that means two projects right now. One puts your VS Code agent sessions on your phone. The other is the procedures kit I use to run my own personal agent.</p>
+    <p>Mostly that means three projects right now. One puts your VS Code agent sessions on your phone. One connects agent hosts and clients over dev tunnels. And one is the procedures kit I use to run my own personal agent.</p>
     <nav class="links">
       <a href="https://github.com/GreenJeans">GitHub</a>
       <a href="https://discord.gg/4u9DKfMsVs">Discord</a>
@@ -60,7 +101,7 @@
   <section class="card lead" id="hostline">
     <h2>Hostline</h2>
     <img class="shot" src="hostline-shot.jpg" width="540" height="960" loading="lazy" alt="Hostline on a phone, showing a live VS Code agent session: the transcript, test results, and quick replies">
-    <p>A native Android client for VS Code agent sessions, built on Microsoft's Agent Host Protocol.</p>
+    <p>A native Android client for VS Code agent sessions, built on Microsoft's Agent Host Protocol. It is the first mobile client listed on Microsoft's AHP implementations page.</p>
     <p>I built it because I kept getting stuck at my desk babysitting sessions. From your phone you can watch the transcript, get pinged when the agent is waiting on you, read the diff, and approve or deny tool calls.</p>
     <p class="muted">Monitoring is free. Approvals and steering are Pro, a one time unlock. It connects to your own tunnel or a self hosted server. No relay, no account, no telemetry. iOS is in the works.</p>
     <div class="actions">
@@ -69,6 +110,17 @@
       <a href="https://github.com/microsoft/agent-host-protocol">Agent Host Protocol</a>
     </div>
     <p class="muted support">Support: open an issue on GitHub or ask in Discord. <a href="https://greenjeans.github.io/ahp-client-legal/privacy-policy">Privacy policy</a></p>
+  </section>
+
+  <section class="card" id="devtunnel">
+    <h2>ahp-devtunnel-cli</h2>
+    <p>A command line bridge between agent hosts and the clients that talk to them, over Microsoft dev tunnels.</p>
+    <p>Hostline needs a way to reach the agent sessions running on your machines. This is that way. It publishes and connects Agent Host Protocol sessions through a dev tunnel, and handles the session bookkeeping in the CLI instead of by hand.</p>
+    <p class="muted">Open source, and the piece other AHP clients can build on too.</p>
+    <div class="actions">
+      <a href="https://github.com/GreenJeans/ahp-devtunnel-cli">GitHub</a>
+      <a href="https://github.com/microsoft/agent-host-protocol">Agent Host Protocol</a>
+    </div>
   </section>
 
   <section class="card" id="kit">
@@ -85,6 +137,7 @@
   <section id="about">
     <h2>About</h2>
     <p>I'm Tyler Morita. Lead Quality Engineer at InEight, where I build AI agent frameworks and engineering standards.</p>
+    <p>The through line in all of it: agents you can supervise. Watch what they do, approve what matters, keep the receipts.</p>
     <p>Outside work I ship the projects above and hang out in agent communities, mostly r/MuseAgent, sharing what actually works and what breaks.</p>
     <p class="closer">Start anywhere: <a href="https://play.google.com/store/apps/details?id=com.greenjeans.ahpclient">Hostline on Google Play</a>, <a href="https://github.com/GreenJeans/muse-setup-kit">the kit on GitHub</a>, or <a href="https://discord.gg/4u9DKfMsVs">say hi in Discord</a>.</p>
   </section>
