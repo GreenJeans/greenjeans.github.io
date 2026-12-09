@@ -4,7 +4,7 @@
 
 ## Projects
 
-- [Hostline](https://github.com/GreenJeans/ahp-android-client): Native Android and iOS client for VS Code agent sessions, built on Microsoft's Agent Host Protocol. First mobile client listed on Microsoft's AHP implementations page. Watch transcripts, get pinged when an agent waits on you, approve or deny tool calls from your phone. Live on the App Store (iOS 0.2.0 notifies locally only; push arrives with the parity update in build): https://apps.apple.com/us/app/hostline-ahp-client/id6833331117 — On Google Play (closed testing): https://play.google.com/store/apps/details?id=com.greenjeans.ahpclient — Support: support@capngreenjeans.com
+- [Hostline](https://github.com/GreenJeans/ahp-android-client): Native Android and iOS client for VS Code agent sessions, built on Microsoft's Agent Host Protocol. First mobile client listed on Microsoft's AHP implementations page. Watch transcripts, get pinged when an agent waits on you, approve or deny tool calls from your phone. Live on the App Store (0.2.4, push notifications included): https://apps.apple.com/us/app/hostline-ahp-client/id6833331117 — On Google Play (closed testing): https://play.google.com/store/apps/details?id=com.greenjeans.ahpclient — Support: support@capngreenjeans.com
 - [ahp-devtunnel-cli](https://github.com/GreenJeans/ahp-devtunnel-cli): Command line bridge between agent hosts and clients over Microsoft dev tunnels. Publishes and connects Agent Host Protocol sessions through a dev tunnel, with session bookkeeping handled in the CLI.
 - [Muse Setup Kit](https://github.com/GreenJeans/muse-setup-kit): Kit for turning a fresh Muse install into a disciplined personal agent: procedures, memory, a morning brief, and coordination patterns. Free and open source.
 
